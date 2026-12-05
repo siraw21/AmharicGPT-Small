@@ -1,0 +1,26 @@
+
+# Data files (too large for GitHub — stored in Drive)
+data/**/*.jsonl
+data/**/*.json
+data/**/*.csv
+
+# Model artifacts
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.DS_Store
+
+# Colab
+.config/
+sample_data/
