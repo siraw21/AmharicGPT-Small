@@ -24,3 +24,6 @@ __pycache__/
 # Colab
 .config/
 sample_data/
+
+# Tokenized arrays
+data/**/*.npy
