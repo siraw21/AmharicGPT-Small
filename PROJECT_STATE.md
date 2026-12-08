@@ -21,8 +21,13 @@ Learner: beginner. Approach: learning by building, step-by-step, no wasted work.
   - val_tokens.npy:   (7,705, 257) uint16
   - Files: data/processed/{vocab.json, train_tokens.npy, val_tokens.npy, TOKENIZER.md}
 
-- **Day 4–5 — GPT architecture**: NEXT
-  - Embeddings, self-attention, transformer blocks, loss, forward/backward
+- **Day 4–5 — GPT architecture**: COMPLETE
+  - MiniGPT: embedding → 4 transformer blocks → lm_head
+  - Config: d_model=128, num_heads=4, num_layers=4, ~1.5M params
+  - Causal mask verified (past cannot see future)
+  - Forward/backward verified, gradients flow to all params
+  - Generate method produces valid (nonsense) Amharic
+  - Checkpoint save/load verified (init_model.pt)
 
 - **Day 6–7 — Training**: planned
 - **Day 8 — Evaluation**: planned
