@@ -30,7 +30,7 @@ Build a small character-level Amharic text-completion model from scratch. Learne
   - Forward/backward verified, gradients flow to all params  
   - Generate method produces valid (nonsense) Amharic  
   - Checkpoint save/load verified (init\_model.pt)  
-- **Day 6–7 — Training**:  
+- **Day 6–7 — Training**:  COMPLETE
 - Config B: d_model=192, num_heads=6, num_layers=6, ~3.2M params
   - 15,000 steps, batch 32, warmup 200, cosine decay LR (3e-4 → 3e-5)
   - AdamW, weight_decay=0.1, grad_clip=1.0
@@ -40,7 +40,12 @@ Build a small character-level Amharic text-completion model from scratch. Learne
   - Checkpoints: checkpoints/best.pt, latest.pt, loss_curve.png
 
 &nbsp;  
-- **Day 8 — Evaluation**: planned
+- **Day 8 — Evaluation**: COMPLETE
+  - BPC: 2.562 | Char perplexity: 5.91 | Memorization: 0/10
+  - Qualitative: 6/12 (T=0.7), 5/12 (T=1.0) — grammatical sentences, topic drifts after ~50-80 chars
+  - Register bias confirmed (news-dominant even on sport/religion prompts)
+  - <EOS><EOS>boundary correctly learned
+  - File: EVALUATION.md
 
 - **Day 9–10 — Publish**: planned
 
